@@ -143,5 +143,5 @@ Change the existing 'Main Menu' to Alt+F3:
   * My other project which I used to work on quite a lot is available at http://curlyankles.sourceforge.net/.
 
 Note the blur plugin is not enabled on the system I took the screenshots from.
-http://circular-application-menu.googlecode.com/svn/trunk/images/one.png
-http://circular-application-menu.googlecode.com/svn/trunk/images/two.png
+![](https://github.com/cole-anstey/circular-application-menu/blob/master/images/one.png)
+![](https://github.com/cole-anstey/circular-application-menu/blob/master/images/two.png)
