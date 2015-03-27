@@ -1,6 +1,4 @@
-**Circular-Application-Menu (C-A-M)** representation for the GNOME desktop.
-
-by Cole Anstey
+**Circular-Application-Menu (C-A-M)** by Cole Anstey
 
 This is a circular-application-menu (C-A-M) *prototype* mirroring the same structure as the existing application menu for the GNOME desktop.  This was originally just a paper prototype which I did back in March 2007, and decided to code over Christmas 2007-2008.
 
