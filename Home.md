@@ -1,4 +1,5 @@
 **Circular-Application-Menu (C-A-M)** representation for the GNOME desktop.
+
 by Cole Anstey
 
 This is a circular-application-menu (C-A-M) *prototype* mirroring the same structure as the existing application menu for the GNOME desktop.  This was originally just a paper prototype which I did back in March 2007, and decided to code over Christmas 2007-2008.
@@ -18,6 +19,7 @@ http://www.youtube.com/watch?v=kzV44KmLJrA
 **Updated**
 
 **This project is no longer maintained and no further contributions will be accepted.**
+27th March 2015 - Moved code to github for reference after being informed that google code was closing
 
 3rd December 2011 - Steffen Rumberger migrated the codebase to GTK+ 3 and Debian “testing/Wheezy”.
 
