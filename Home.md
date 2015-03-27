@@ -9,13 +9,13 @@ http://en.wikipedia.org/wiki/Pie_menu
 
 ** A YouTube Videos of C-A-M In Use **
 
-http://www.youtube.com/watch?v=nXh1Tm24kTE
+YT("http://www.youtube.com/watch?v=nXh1Tm24kTE", print = TRUE)
 
-http://www.youtube.com/watch?v=mNyLu6JoUX8
+YT("http://www.youtube.com/watch?v=mNyLu6JoUX8", print = TRUE)
 
-http://www.youtube.com/watch?v=5yvLfUFHuCc
+YT("http://www.youtube.com/watch?v=5yvLfUFHuCc", print = TRUE)
 
-http://www.youtube.com/watch?v=kzV44KmLJrA
+YT("http://www.youtube.com/watch?v=kzV44KmLJrA", print = TRUE)
 
 **Updated**
 
