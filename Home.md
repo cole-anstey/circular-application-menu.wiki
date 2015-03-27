@@ -1,15 +1,13 @@
-A circular-application-menu (C-A-M) representation for the GNOME desktop.
-
-*Circular-Application-Menu (C-A-M)*
+**Circular-Application-Menu (C-A-M)** representation for the GNOME desktop.
 by Cole Anstey
 
 This is a circular-application-menu (C-A-M) *prototype* mirroring the same structure as the existing application menu for the GNOME desktop.  This was originally just a paper prototype which I did back in March 2007, and decided to code over Christmas 2007-2008.
 
-*Other Implementations*
+**Other Implementations**
 
 http://en.wikipedia.org/wiki/Pie_menu
 
-* A YouTube Videos of C-A-M In Use *
+** A YouTube Videos of C-A-M In Use **
 
 http://www.youtube.com/watch?v=nXh1Tm24kTE
 
@@ -19,9 +17,9 @@ http://www.youtube.com/watch?v=5yvLfUFHuCc
 
 http://www.youtube.com/watch?v=kzV44KmLJrA
 
-*Updated*
+**Updated**
 
-*This project is no longer maintained and no further contributions will be accepted.*
+**This project is no longer maintained and no further contributions will be accepted.**
 
 3rd December 2011 - Steffen Rumberger migrated the codebase to GTK+ 3 and Debian “testing/Wheezy”.
 
@@ -58,7 +56,7 @@ happening for other people in this scenario.
 
 8th March 2008 - Initial revision.
 
-*Requirements*
+**Requirements**
 
 GNOME
 
@@ -68,7 +66,7 @@ gtk+ 2.12
 
 compiz-devel
 
-*Installation*
+**Installation**
 
 svn checkout http://circular-application-menu.googlecode.com/svn/trunk/ circular-application-menu
 
@@ -103,7 +101,7 @@ Application Options:
   -t, --render-tabbed-only
     _Only shows the currently tabbed menu._
 
-*Adding as a panel launcher*
+**Adding as a panel launcher**
 
  # Right-click on any vacant panel space and choose 'Add to Panel' from the displayed context menu. 
  # When the 'Add to Panel' dialog opens, enter these details (ignore the quotes).
@@ -117,19 +115,19 @@ Application Options:
 
 When you click on a menu segment the segment disappears and its displayed as the tab of the child menu.  You can also use Page-Up, Page-Down, Home and End keys to navigate.
 
-*Making C-A-M the default menu for Alt+F1 (Metacity)*
+**Making C-A-M the default menu for Alt+F1 (Metacity)**
 
 Change the existing 'Main Menu' to Alt+F3:
 
   gconftool-2 --set --type string /apps/metacity/global_keybindings/panel_main_menu "<Alt>F3"
 
-*Assign C-A-M as being Alt+F1*
+**Assign C-A-M as being Alt+F1**
 
   gconftool-2 --set --type string /apps/metacity/keybinding_commands/command_1 circular-main-menu
 
   gconftool-2 --set --type string /apps/metacity/global_keybindings/run_command_1 "<Alt>F1"
 
-*Anything Else*
+**Anything Else**
 
   Page-Up/PageDown - Quick jump between menus in the hierachy.
 
@@ -137,7 +135,7 @@ Change the existing 'Main Menu' to Alt+F3:
 
   Right-Click - Moves the currently opened menu to the mouse position.
 
-*Miscellaneous Information*
+**Miscellaneous Information**
 
   * You used to be able to get a Debian pkg from http://www.getdeb.net/app/Circular+Application+Menu.   It's no longer available though I'll leave the link up for posterity.
   * C-A-M receives a mention in the September 2008 issue of the 'LINUX Magazine'.
